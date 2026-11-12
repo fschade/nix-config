@@ -204,6 +204,21 @@ else ä ö ü ~ stay dead:
 
 check: `pgrep -f Karabiner-Core-Service`.
 
+## logi options+ (mx master 4)
+the mouse keeps no profile on board, the button mapping lives in the running
+agent. after the first install:
+- reboot, the installer asks for it
+- privacy & security > accessibility and input monitoring > enable logi
+  options+ (and `logioptionsplus_agent` if listed)
+- in the app: skip the account, settings > turn off analytics
+
+the agent lives in `/Library/Application Support/Logitech.localized/LogiOptionsPlus`,
+the folder the old logitech options used too. clean up only the old
+`Logitech Options.localized` and `Logitech Preference Manager.localized` inside
+it, never the whole folder.
+
+check: `pgrep -f logioptionsplus_agent`.
+
 ## aerospace (tiling wm)
 - privacy & security > accessibility > enable AeroSpace
 
