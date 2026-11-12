@@ -204,6 +204,10 @@ else ä ö ü ~ and the ⌥Tab window switcher stay dead:
 
 check: `pgrep -f Karabiner-Core-Service`.
 
+the keebwerk mega types through its combined keyboard + mouse interface, which
+karabiner leaves unmodified by default. `devices` in karabiner.json turns it on;
+a toggle in the karabiner ui is overwritten on the next deploy.
+
 ⌥Tab opens raycast "switch windows" through a deeplink, raycast's own hotkeys
 are not declarative. no list on ⌥Tab: in raycast, "switch windows" > copy
 deeplink, and compare it with the one in `home/gui/karabiner/karabiner.json`.

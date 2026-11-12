@@ -9,6 +9,17 @@
       "virtual_hid_keyboard": {
         "keyboard_type_v2": "ansi"
       },
+      "devices": [
+        {
+          "identifiers": {
+            "is_keyboard": true,
+            "is_pointing_device": true,
+            "product_id": 19265,
+            "vendor_id": 35176
+          },
+          "ignore": false
+        }
+      ],
       "complex_modifications": {
         "rules": [
           {
