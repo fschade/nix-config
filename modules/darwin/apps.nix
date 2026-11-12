@@ -26,7 +26,6 @@
       "itsycal"
       "via" # keyboard configurator
       "karabiner-elements" # key remaps: ⌥a/o/u umlauts, ⌥n tilde (see home/gui/karabiner)
-      "alt-tab" # ⌥Tab window switcher like windows, all windows not just apps
       "logi-options+" # mx master 4: gesture button, haptic panel, actions ring
 
       "macshot" # screenshots + annotation, scroll-capture, gif, ocr, pii redact

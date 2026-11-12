@@ -197,12 +197,16 @@ built into /Applications during `mise run deploy`. format and builder are in
 - `mise run web-app dmg` wants "control Finder" automation to style the
   installer window, without it the DMG is plain but works
 
-## karabiner (umlauts + tilde)
-else ä ö ü ~ stay dead:
+## karabiner (umlauts + tilde, ⌥Tab)
+else ä ö ü ~ and the ⌥Tab window switcher stay dead:
 - privacy & security > allow the karabiner system extension
 - privacy & security > input monitoring > enable karabiner
 
 check: `pgrep -f Karabiner-Core-Service`.
+
+⌥Tab opens raycast "switch windows" through a deeplink, raycast's own hotkeys
+are not declarative. no list on ⌥Tab: in raycast, "switch windows" > copy
+deeplink, and compare it with the one in `home/gui/karabiner/karabiner.json`.
 
 ## logi options+ (mx master 4)
 the mouse keeps no profile on board, the button mapping lives in the running

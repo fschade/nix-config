@@ -14,7 +14,6 @@
 
   config = {
     local.loginItems = [
-      "/Applications/AltTab.app" # its hotkey only works while it runs
       "/Applications/BetterDisplay.app"
       "/Applications/Amphetamine.app"
       "/Applications/JetBrains Toolbox.app"

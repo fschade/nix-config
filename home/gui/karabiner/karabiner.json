@@ -98,6 +98,21 @@
                 ]
               }
             ]
+          },
+          {
+            "description": "⌥Tab -> raycast switch windows (raycast keeps its own hotkeys in an encrypted db)",
+            "manipulators": [
+              {
+                "type": "basic",
+                "from": {
+                  "key_code": "tab",
+                  "modifiers": { "mandatory": ["option"] }
+                },
+                "to": [
+                  { "shell_command": "open -g raycast://extensions/raycast/navigation/switch-windows" }
+                ]
+              }
+            ]
           }
         ]
       }

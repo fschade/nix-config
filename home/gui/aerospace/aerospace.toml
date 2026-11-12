@@ -98,7 +98,7 @@ alt-shift-7 = 'move-node-to-workspace 7'
 alt-shift-8 = 'move-node-to-workspace 8'
 alt-shift-9 = 'move-node-to-workspace 9'
 
-# ⌥Tab / ⌥⇧Tab stay free for AltTab (the window switcher, see apps.nix), so
+# ⌥Tab / ⌥⇧Tab stay free for raycast "switch windows" (see home/gui/karabiner), so
 # back-and-forth + move-to-monitor live on ⌥` / ⌥⇧` instead
 alt-backtick = 'workspace-back-and-forth'
 alt-shift-backtick = 'move-workspace-to-monitor --wrap-around next'
