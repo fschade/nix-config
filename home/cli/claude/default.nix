@@ -115,6 +115,7 @@ in {
     "${inputs.plugins-official}/plugins/claude-security"
     "${inputs.plugins-official}/plugins/session-report"
     "${inputs.plugins-official}/plugins/skill-creator"
+    ./plugin
   ];
 
   home.file = {
