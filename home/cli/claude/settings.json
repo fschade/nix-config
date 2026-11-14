@@ -80,6 +80,11 @@
   "sandbox": {
     "enabled": true,
     "allowUnsandboxedCommands": false,
+    "excludedCommands": [
+      "git worktree remove *",
+      "git worktree prune",
+      "git worktree prune *"
+    ],
     "filesystem": {
       "allowWrite": [
         "~/.cache",

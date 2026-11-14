@@ -10,9 +10,7 @@
   "destructive_command_protection": {
     "enabled": true,
     "overrides": {
-      "git.stash-drop": "off",
-      "git.branch-force-delete": "off",
-      "git.worktree-remove-force": "off"
+      "git.stash-drop": "off"
     },
     "allow_paths": []
   },

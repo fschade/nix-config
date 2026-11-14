@@ -43,6 +43,9 @@ Every project. A project's CLAUDE.md adds or overrides, except the hard limits.
   what the change is not about, a security boundary (hooks, permissions,
   secrets), a real comprehension gap. Once, recommendation first.
 - Only the project you were started in; anything outside, ask.
+- One command per Bash call, no `cd dir &&` prefix: a chain hides the command
+  from `excludedCommands` and permission rules. Use absolute paths or the
+  tool's own flag (`git -C`, `make -C`); a subagent's cwd does not persist.
 - Smallest diff that solves it. No drive-by refactors, no speculative
   abstractions.
 - No new dependencies without asking, no hand-rolling what one already does.
@@ -79,6 +82,11 @@ Every project. A project's CLAUDE.md adds or overrides, except the hard limits.
 - Never amend, rebase or reset commits you did not create in this session.
 - Your worktrees: `<repo>/.claude/worktrees/<name>`, own branch, removed after
   the merge. Next to the repo is where mine land.
+- Cleanup of your worktrees and merged branches is yours, never a Your turn
+  step: `git worktree remove`, `git worktree prune`, `git branch -d`, each its
+  own Bash call (`remove`/`prune` run outside the sandbox only unchained). The
+  `.git/config` lock warning on `branch -d` is the sandbox, the branch is gone.
+  `cd` to the repo root before removing the worktree the session stands in.
 - Stage by naming paths, never `git add -A` or `.`. A bare `git add` only when
   a tool needs it (nix sees tracked files only), and say so.
 - Conventional commits, lowercase, no trailing period, subject only, at most
