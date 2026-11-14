@@ -133,6 +133,13 @@ needs it.
 they sit inside the project and intellij would index them. settings, editor,
 file types, "ignore files and folders": add `worktrees`.
 
+## orca (one-time)
+nix ships orca's claude hooks and its skills, its theme sync would rewrite
+`theme` in `~/.claude/settings.json` on every start. settings, appearance, below
+the terminal theme: turn off "match claude code to terminal theme". a cask
+update that changes orca's hook text shows up as orca rewriting the hooks
+again: copy the new ones into `home/cli/claude/orca-hooks.json`.
+
 ## dell u4025qw hub (mac-studio)
 the monitor hub links at usb 2.0, so dac, webcam and the 2.5g ethernet share 480
 mbps and the adi-2 drops out under network load. connect via the tb4 upstream
