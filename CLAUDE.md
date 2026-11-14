@@ -11,14 +11,11 @@ manual step a change creates belongs there.
   `flake.nix`, `templates/` holds the hostless generic configs. A darwin host is
   a full system config, a linux host is home-manager only. Home configurations
   are keyed `<user>@<host>`.
-- `modules/darwin/` system level, nix-darwin options
 - `home/` user level, split `cli` / `gui` / `os`. `home/cli/claude/` is payload,
   not config for this repo: it becomes `~/.claude` and applies in every project,
   so a change there goes live on the next deploy.
 - `custom/` non-Nix payload: shell, config, templates, assets. See
   `custom/README.md`.
-- `scripts/` the bodies behind the mise tasks
-- `tools/` self-contained tooling, own README (`tools/web-app`)
 
 A module is a single `.nix` file. It becomes a directory with `default.nix` only
 when it needs siblings: several modules that read better split
