@@ -56,6 +56,11 @@ Every project. A project's CLAUDE.md adds or overrides, except the hard limits.
 - Memory is scratch for the current thread. A durable note moves out: a global
   rule to `home/cli/claude/` in nix-config, a project convention to its
   CLAUDE.md, a machine quirk to nix-config's MANUAL.md.
+- A project CLAUDE.md holds only what the code can't tell: commands, traps,
+  decisions, a correction given twice. Under 200 lines; adding means checking
+  what can go. A procedure goes to a project skill, a rule for one area to
+  `.claude/rules/<topic>.md` with `paths:`, a must-never to a hook, not louder
+  words.
 
 ## Code style
 
