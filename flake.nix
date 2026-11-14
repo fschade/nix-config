@@ -89,6 +89,10 @@
       url = "github:sozercan/homebrew-repo"; # kaset
       flake = false;
     };
+    homebrew-stablyai = {
+      url = "github:stablyai/homebrew-orca"; # orca
+      flake = false;
+    };
   };
 
   outputs = {

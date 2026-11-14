@@ -20,6 +20,7 @@ in {
       "homebrew/homebrew-cask" = inputs.homebrew-cask;
       "nikitabobko/homebrew-tap" = inputs.homebrew-nikitabobko;
       "sozercan/homebrew-repo" = inputs.homebrew-sozercan;
+      "stablyai/homebrew-orca" = inputs.homebrew-stablyai;
     };
   };
 

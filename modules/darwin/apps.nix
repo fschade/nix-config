@@ -58,6 +58,7 @@
 
       "nikitabobko/tap/aerospace"
       "sozercan/repo/kaset" # yt-music
+      "stablyai/orca/orca" # runs coding agents side by side, one git worktree each
     ];
   };
 }
