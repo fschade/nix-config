@@ -1,0 +1,579 @@
+{
+  "rulebook_version": 2,
+  "name": "outward",
+  "version": "1.0.0",
+  "description": "Blocks gh commands that publish to github. gh api is blocked whole: its method and body flags have too many spellings for exact-token matching. Gap: gh -R o/r pr create slips through, an unknown option is skipped without its value.",
+  "allowed_commands": [
+    "gh"
+  ],
+  "rules": [
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "api"
+        ]
+      },
+      "name": "gh-api",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "gist",
+          "create"
+        ]
+      },
+      "name": "gh-gist-create",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "gist",
+          "edit"
+        ]
+      },
+      "name": "gh-gist-edit",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "gist",
+          "delete"
+        ]
+      },
+      "name": "gh-gist-delete",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "issue",
+          "create"
+        ]
+      },
+      "name": "gh-issue-create",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "issue",
+          "comment"
+        ]
+      },
+      "name": "gh-issue-comment",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "issue",
+          "edit"
+        ]
+      },
+      "name": "gh-issue-edit",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "issue",
+          "close"
+        ]
+      },
+      "name": "gh-issue-close",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "issue",
+          "reopen"
+        ]
+      },
+      "name": "gh-issue-reopen",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "issue",
+          "delete"
+        ]
+      },
+      "name": "gh-issue-delete",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "issue",
+          "transfer"
+        ]
+      },
+      "name": "gh-issue-transfer",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "issue",
+          "pin"
+        ]
+      },
+      "name": "gh-issue-pin",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "issue",
+          "lock"
+        ]
+      },
+      "name": "gh-issue-lock",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "label",
+          "create"
+        ]
+      },
+      "name": "gh-label-create",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "label",
+          "edit"
+        ]
+      },
+      "name": "gh-label-edit",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "label",
+          "delete"
+        ]
+      },
+      "name": "gh-label-delete",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "label",
+          "clone"
+        ]
+      },
+      "name": "gh-label-clone",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "pr",
+          "create"
+        ]
+      },
+      "name": "gh-pr-create",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "pr",
+          "comment"
+        ]
+      },
+      "name": "gh-pr-comment",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "pr",
+          "review"
+        ]
+      },
+      "name": "gh-pr-review",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "pr",
+          "merge"
+        ]
+      },
+      "name": "gh-pr-merge",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "pr",
+          "edit"
+        ]
+      },
+      "name": "gh-pr-edit",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "pr",
+          "close"
+        ]
+      },
+      "name": "gh-pr-close",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "pr",
+          "reopen"
+        ]
+      },
+      "name": "gh-pr-reopen",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "pr",
+          "ready"
+        ]
+      },
+      "name": "gh-pr-ready",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "release",
+          "create"
+        ]
+      },
+      "name": "gh-release-create",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "release",
+          "upload"
+        ]
+      },
+      "name": "gh-release-upload",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "release",
+          "edit"
+        ]
+      },
+      "name": "gh-release-edit",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "release",
+          "delete"
+        ]
+      },
+      "name": "gh-release-delete",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "repo",
+          "create"
+        ]
+      },
+      "name": "gh-repo-create",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "repo",
+          "edit"
+        ]
+      },
+      "name": "gh-repo-edit",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "repo",
+          "delete"
+        ]
+      },
+      "name": "gh-repo-delete",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "repo",
+          "fork"
+        ]
+      },
+      "name": "gh-repo-fork",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "repo",
+          "rename"
+        ]
+      },
+      "name": "gh-repo-rename",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "repo",
+          "archive"
+        ]
+      },
+      "name": "gh-repo-archive",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "run",
+          "rerun"
+        ]
+      },
+      "name": "gh-run-rerun",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "run",
+          "cancel"
+        ]
+      },
+      "name": "gh-run-cancel",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "run",
+          "delete"
+        ]
+      },
+      "name": "gh-run-delete",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "secret",
+          "set"
+        ]
+      },
+      "name": "gh-secret-set",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "secret",
+          "delete"
+        ]
+      },
+      "name": "gh-secret-delete",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "variable",
+          "set"
+        ]
+      },
+      "name": "gh-variable-set",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "variable",
+          "delete"
+        ]
+      },
+      "name": "gh-variable-delete",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "workflow",
+          "run"
+        ]
+      },
+      "name": "gh-workflow-run",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "workflow",
+          "enable"
+        ]
+      },
+      "name": "gh-workflow-enable",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    },
+    {
+      "command": "gh",
+      "intent": "manual_only",
+      "match": {
+        "command_path": [
+          "workflow",
+          "disable"
+        ]
+      },
+      "name": "gh-workflow-disable",
+      "reason": "Nothing leaves this machine in the user's name: draft it into a file or the reply, the user sends it."
+    }
+  ],
+  "tests": [
+    {
+      "command": "gh pr create --fill",
+      "expect": "blocked",
+      "rule": "gh-pr-create"
+    },
+    {
+      "command": "cd /tmp && gh issue comment 1 --body hi",
+      "expect": "blocked",
+      "rule": "gh-issue-comment"
+    },
+    {
+      "command": "gh api repos/example/example/issues -f title=x",
+      "expect": "blocked",
+      "rule": "gh-api"
+    },
+    {
+      "command": "gh pr checkout 1",
+      "expect": "allowed"
+    },
+    {
+      "command": "gh pr view 1 --comments",
+      "expect": "allowed"
+    },
+    {
+      "command": "gh issue list",
+      "expect": "allowed"
+    }
+  ]
+}

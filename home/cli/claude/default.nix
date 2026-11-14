@@ -148,5 +148,8 @@ in {
     # cc-safety-net refuses a symlinked policy, so a copy instead of home.file
     $DRY_RUN_CMD install -d -m700 "$HOME/.cc-safety-net"
     $DRY_RUN_CMD install -m600 ${./cc-safety-net.json} "$HOME/.cc-safety-net/policy.json"
+    $DRY_RUN_CMD install -d -m700 "$HOME/.cc-safety-net/rules" "$HOME/.cc-safety-net/rules/outward"
+    $DRY_RUN_CMD install -m600 ${./cc-safety-net-rules/rule.json} "$HOME/.cc-safety-net/rules/rule.json"
+    $DRY_RUN_CMD install -m600 ${./cc-safety-net-rules/outward/rulebook.json} "$HOME/.cc-safety-net/rules/outward/rulebook.json"
   '';
 }
