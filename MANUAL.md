@@ -70,6 +70,11 @@ past the home-manager guard. new terminal window, or in the running one:
     unset __HM_SESS_VARS_SOURCED
     exec zsh -l
 
+## claude code mcp login (one-time, per machine)
+remote mcp servers come with the personal plugin (`home/cli/claude/plugin/.mcp.json`)
+and log in by oauth. in claude: `/mcp`, pick `plugin:personal:outline`,
+authenticate.
+
 ## ssh key per project (one-time, per server)
 own key, own non-root user:
 
