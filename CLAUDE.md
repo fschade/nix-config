@@ -2,7 +2,8 @@
 
 Declarative setup for my machines: nix-darwin plus home-manager, one flake.
 `README.md` has the commands, `MANUAL.md` the steps nix cannot do, and every
-manual step a change creates belongs there.
+manual step a change creates belongs there. `WATCHLIST.md` holds tools looked at
+and not adopted; a tool evaluated in a session goes there.
 
 ## Layout
 
