@@ -3,7 +3,7 @@
 # Read a doc: workflow (which step in which order)
 glow -p <doc>
 
-$ doc: printf '%s\t%s\n' workflow ~/.claude/workflow.md workflow-rules ~/.claude/rules/workflow.md --- --column 2 --delimiter '\t' --prevent-extra --preview 'glow -s dark -w "$FZF_PREVIEW_COLUMNS" {2}'
+$ doc: printf '%s\t%s\n' workflow ~/.claude/workflow.md --- --column 2 --delimiter '\t' --prevent-extra --preview 'glow -s dark -w "$FZF_PREVIEW_COLUMNS" {2}'
 
 % ai, guards, claude
 

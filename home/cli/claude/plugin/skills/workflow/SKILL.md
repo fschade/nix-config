@@ -5,6 +5,10 @@ description: The user's step order for a feature or big decision (egm brainstorm
 
 # Workflow
 
+Small work goes straight to the build. The design steps are for what is
+expensive to undo: a format, the architecture, a security boundary. A bug fix:
+the fix and its test, then `/code-review`.
+
 ## Feature or big decision
 
 1. `/egm:egm-brainstorm <idea>` writes a brief.
@@ -26,3 +30,14 @@ A plan that already stands skips to step 4.
 3. Fresh session: `/code-review <pr>`, plus `/egm:egm-drift-report <doc>` if a
    design doc stands behind it.
 4. I pick the findings and post the comments.
+
+## Rules
+
+- A skill asks at its own gates; I start the next one.
+- One document per piece of work. A project with a plan or decisions file
+  reviews that one.
+- Reviews run in a fresh session and name what they did not prove.
+- Per drift I decide whether doc or code moves.
+- Re-review a stage only after a substantial fix, once at most.
+- `.egm/` holds one piece of work. Files from another design: name them to me,
+  delete only on my ok.

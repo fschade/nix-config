@@ -140,7 +140,6 @@ in {
 
   home.file = {
     ".claude/hooks".source = hooks;
-    ".claude/rules".source = ./rules;
     # readable copy for the navi cheat, claude loads the skill from the plugin
     ".claude/workflow.md".source = ./plugin/skills/workflow/SKILL.md;
     ".claude/skills".source = locked "skills";
