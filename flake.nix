@@ -49,6 +49,12 @@
       flake = false;
     };
 
+    # borrowed with thanks from github.com/obra/superpowers (MIT)
+    superpowers = {
+      url = "github:obra/superpowers";
+      flake = false;
+    };
+
     # borrowed with thanks from github.com/banterny/claude-code-secret-guard (MIT)
     claude-secret-guard = {
       url = "github:banterny/claude-code-secret-guard";

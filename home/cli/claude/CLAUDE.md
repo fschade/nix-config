@@ -151,6 +151,7 @@ for attempt in range(3):
 - Commit completed, green units on your own; list them (short hash + message)
   at the end of the reply.
 - Never amend, rebase or reset commits you did not create in this session.
+- Merging your branch locally after green tests is fine, a push never.
 - Your worktrees: `<repo>/.claude/worktrees/<name>`, own branch, removed after
   the merge. Next to the repo is where mine land.
 - Cleanup of your worktrees and merged branches is yours, never a Your turn
@@ -178,4 +179,6 @@ for attempt in range(3):
   `<repo>/.agents/skills`) are yours to install.
 - EGM artifact directory: .egm
   Relative to the working directory, so egm starts from the repo root.
+- Superpowers artifacts: designs in `.superpowers/specs/`, plans in
+  `.superpowers/plans/`, uncommitted. Never in `.egm/` or `docs/`.
 - Task runner: mise. Read mise.toml before inventing commands.

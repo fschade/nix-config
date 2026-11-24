@@ -22,6 +22,7 @@
 .claude/worktrees/
 CLAUDE.local.md
 .egm/
+.superpowers/
 
 # direnv / nix / mise
 .direnv/

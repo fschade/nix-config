@@ -45,6 +45,14 @@ nix: binary plus the hook in `home/cli/claude/settings.json`, and
 `PLANNOTATOR_SHARE=disabled`, `PLANNOTATOR_JINA=0`, `PLANNOTATOR_AI=disabled`.
 by default shares go to share.plannotator.ai and urls to jina, both outward.
 
+### superpowers trial (github.com/obra/superpowers), adopted on trial
+built in `home/cli/claude/plugins.nix` without hooks, using-superpowers, tdd
+and writing-skills. risks: subagent-driven-development is token-heavy
+(upstream #2551, #2612), v7 brainstorming asks many questions (#2530). trial
+on the next odus feature: compare `/session-report` tokens per subagent call
+with the week of 2026-11-17. if it does not pay off: drop the input and the
+plugin, move this entry to rejected with the numbers.
+
 ## rejected
 
 - dory (github.com/Augani/dory): orbstack replacement, single maintainer.
@@ -63,3 +71,7 @@ by default shares go to share.plannotator.ai and urls to jina, both outward.
 - claude-trading-skills (github.com/tradermonty/claude-trading-skills):
   analysis skills for trading, paid data apis. only as a project skill if
   trading becomes a thing.
+- agent-teams (github.com/wshobson/agents, plugin agent-teams): needs the
+  experimental agent-teams flag and tmux mode, no review per task, a paid tier.
+- feature-dev (github.com/anthropics/claude-plugins-official): its agents
+  cannot run Bash or tests and there is no implementer agent.
