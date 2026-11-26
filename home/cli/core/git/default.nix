@@ -10,7 +10,7 @@
     text = builtins.readFile ../../../../custom/scripts/common/git-branches.sh;
   };
 in {
-  home.packages = [pkgs.committed pkgs.difftastic gitBranches];
+  home.packages = [pkgs.committed pkgs.difftastic pkgs.tuicr gitBranches];
 
   programs.gh = {
     enable = true;
